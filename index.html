@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MaterializeCSS - Framework CSS Moderno</title>
+    
+    <!-- Materialize CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Estilos Personalizados -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="blue darken-2">
+        <div class="nav-wrapper container">
+            <a href="#" class="brand-logo">MaterializeCSS</a>
+            <a href="#" data-target="mobile-nav" class="sidenav-trigger">
+                <i class="material-icons">menu</i>
+            </a>
+            <ul class="right hide-on-med-and-down">
+                <li><a href="#introduccion">Introducción</a></li>
+                <li><a href="#maquetacion">Maquetación</a></li>
+                <li><a href="#componentes">Componentes</a></li>
+                <li><a href="#tipografia">Tipografía</a></li>
+                <li><a href="#ejemplo">Ejemplo Práctico</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Mobile Nav -->
+    <ul class="sidenav" id="mobile-nav">
+        <li><a href="#introduccion">Introducción</a></li>
+        <li><a href="#maquetacion">Maquetación</a></li>
+        <li><a href="#componentes">Componentes</a></li>
+        <li><a href="#tipografia">Tipografía</a></li>
+        <li><a href="#ejemplo">Ejemplo Práctico</a></li>
+    </ul>
+
+    <!-- Hero Section -->
+    <div class="blue darken-1 white-text section-padding">
+        <div class="container center-align">
+            <h1>MaterializeCSS Framework</h1>
+            <h4>Un Framework CSS Moderno basado en Material Design</h4>
+            <div class="row">
+                <div class="col s12 m6 offset-m3">
+                    <div class="card">
+                        <div class="card-content">
+                            <span class="card-title">Explora las características</span>
+                            <p>Navega por las diferentes secciones para descubrir todo sobre MaterializeCSS</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Introducción Section -->
+    <section id="introduccion" class="section-padding grey lighten-4">
+        <div class="container">
+            <h2 class="center-align">Introducción a MaterializeCSS</h2>
+            
+            <div class="row">
+                <div class="col s12 m6">
+                    <div class="card blue lighten-5">
+                        <div class="card-content">
+                            <span class="card-title blue-text text-darken-2">
+                                <i class="material-icons left">info</i>¿Qué es?
+                            </span>
+                            <p>MaterializeCSS es un framework CSS moderno que implementa los principios de Material Design de Google. Proporciona componentes pre-diseñados y utilidades para crear interfaces web atractivas y responsivas.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col s12 m6">
+                    <div class="card green lighten-5">
+                        <div class="card-content">
+                            <span class="card-title green-text text-darken-2">
+                                <i class="material-icons left">build</i>¿Para qué sirve?
+                            </span>
+                            <p>Facilita el desarrollo frontend proporcionando componentes listos para usar, sistema de grid responsive, animaciones fluidas y una base sólida para aplicaciones web modernas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col s12 m6">
+                    <div class="card">
+                        <div class="card-content">
+                            <span class="card-title green-text text-darken-2">
+                                <i class="material-icons left">thumb_up</i>Ventajas
+                            </span>
+                            <ul class="collection">
+                                <li class="collection-item">Basado en Material Design</li>
+                                <li class="collection-item">Totalmente responsive</li>
+                                <li class="collection-item">Componentes pre-construidos</li>
+                                <li class="collection-item">Fácil de aprender</li>
+                                <li class="collection-item">Excelente documentación</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col s12 m6">
+                    <div class="card">
+                        <div class="card-content">
+                            <span class="card-title red-text text-darken-2">
+                                <i class="material-icons left">thumb_down</i>Desventajas
+                            </span>
+                            <ul class="collection">
+                                <li class="collection-item">Menos personalizable</li>
+                                <li class="collection-item">Tamaño de archivo grande</li>
+                                <li class="collection-item">Dependencia de JavaScript</li>
+                                <li class="collection-item">Estilo muy específico</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Maquetación Section -->
+    <section id="maquetacion" class="section-padding">
+        <div class="container">
+            <h2 class="center-align">Maquetación</h2>
+            
+            <div class="row">
+                <div class="col s12">
+                    <h4>Sistema de Grid</h4>
+                    <p>MaterializeCSS utiliza un sistema de grid de 12 columnas basado en flexbox.</p>
+                    
+                    <div class="code-example">
+                        &lt;div class="row"&gt;<br>
+                        &nbsp;&nbsp;&lt;div class="col s12 m6 l4"&gt;Columna 1&lt;/div&gt;<br>
+                        &nbsp;&nbsp;&lt;div class="col s12 m6 l4"&gt;Columna 2&lt;/div&gt;<br>
+                        &nbsp;&nbsp;&lt;div class="col s12 m12 l4"&gt;Columna 3&lt;/div&gt;<br>
+                        &lt;/div&gt;
+                    </div>
+                    
+                    <!-- Demo Grid -->
+                    <div class="row">
+                        <div class="col s12 m6 l4">
+                            <div class="card-panel blue lighten-4 center-align">
+                                <strong>s12 m6 l4</strong><br>
+                                Pequeño: 12 columnas<br>
+                                Mediano: 6 columnas<br>
+                                Grande: 4 columnas
+                            </div>
+                        </div>
+                        <div class="col s12 m6 l4">
+                            <div class="card-panel green lighten-4 center-align">
+                                <strong>s12 m6 l4</strong><br>
+                                Pequeño: 12 columnas<br>
+                                Mediano: 6 columnas<br>
+                                Grande: 4 columnas
+                            </div>
+                        </div>
+                        <div class="col s12 m12 l4">
+                            <div class="card-panel red lighten-4 center-align">
+                                <strong>s12 m12 l4</strong><br>
+                                Pequeño: 12 columnas<br>
+                                Mediano: 12 columnas<br>
+                                Grande: 4 columnas
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col s12 m6">
+                    <h4>Flexbox</h4>
+                    <p>MaterializeCSS incluye clases de flexbox para alineación y distribución.</p>
+                    
+                    <div class="code-example">
+                        &lt;div class="valign-wrapper" style="height: 100px;"&gt;<br>
+                        &nbsp;&nbsp;&lt;div&gt;Contenido centrado verticalmente&lt;/div&gt;<br>
+                        &lt;/div&gt;
+                    </div>
+                    
+                    <div class="card-panel valign-wrapper" style="height: 100px;">
+                        <div class="center-align" style="width: 100%;">Contenido centrado verticalmente</div>
+                    </div>
+                </div>
+                
+                <div class="col s12 m6">
+                    <h4>Responsive Design</h4>
+                    <p>Breakpoints predefinidos para diferentes tamaños de pantalla:</p>
+                    
+                    <ul class="collection">
+                        <li class="collection-item">
+                            <strong>Small:</strong> ≤ 600px (móviles)
+                        </li>
+                        <li class="collection-item">
+                            <strong>Medium:</strong> ≤ 992px (tablets)
+                        </li>
+                        <li class="collection-item">
+                            <strong>Large:</strong> > 992px (desktop)
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Componentes Section -->
+    <section id="componentes" class="section-padding grey lighten-4">
+        <div class="container">
+            <h2 class="center-align">Componentes</h2>
+            
+            <!-- Botones -->
+            <div class="row">
+                <div class="col s12">
+                    <h4>Botones</h4>
+                    <p>MaterializeCSS ofrece variedad de estilos de botones.</p>
+                    
+                    <div class="code-example">
+                        &lt;button class="btn waves-effect waves-light" type="submit"&gt;<br>
+                        &nbsp;&nbsp;Botón Principal&lt;i class="material-icons right"&gt;send&lt;/i&gt;<br>
+                        &lt;/button&gt;<br>
+                        &lt;a class="waves-effect waves-teal btn-flat"&gt;Botón Plano&lt;/a&gt;<br>
+                        &lt;button class="btn-floating btn-large waves-effect waves-light red"&gt;<br>
+                        &nbsp;&nbsp;&lt;i class="material-icons"&gt;add&lt;/i&gt;<br>
+                        &lt;/button&gt;
+                    </div>
+                    
+                    <div class="center-align" style="margin: 20px 0;">
+                        <button class="btn waves-effect waves-light">
+                            Botón Principal<i class="material-icons right">send</i>
+                        </button>
+                        <a class="waves-effect waves-teal btn-flat">Botón Plano</a>
+                        <button class="btn-floating btn-large waves-effect waves-light red">
+                            <i class="material-icons">add</i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cards -->
+            <div class="row">
+                <div class="col s12">
+                    <h4>Cards</h4>
+                    <p>Componentes versátiles para mostrar contenido de manera organizada.</p>
+                    
+                    <div class="code-example">
+                        &lt;div class="card"&gt;<br>
+                        &nbsp;&nbsp;&lt;div class="card-image"&gt;<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&lt;img src="imagen.jpg"&gt;<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&lt;span class="card-title"&gt;Título&lt;/span&gt;<br>
+                        &nbsp;&nbsp;&lt;/div&gt;<br>
+                        &nbsp;&nbsp;&lt;div class="card-content"&gt;<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;Contenido de la card&lt;/p&gt;<br>
+                        &nbsp;&nbsp;&lt;/div&gt;<br>
+                        &lt;/div&gt;
+                    </div>
+                    
+                    <div class="col s12 m4">
+                        <div class="card demo-card">
+                            <div class="card-image">
+                                <img src="https://via.placeholder.com/300x200/424242/ffffff?text=Material+Design" alt="Demo">
+                                <span class="card-title">Card Demo</span>
+                            </div>
+                            <div class="card-content">
+                                <p>Esta es una card de ejemplo mostrando la estructura básica del componente.</p>
+                            </div>
+                            <div class="card-action">
+                                <a href="#">Ver más</a>
+                                <a href="#">Compartir</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Formularios -->
+            <div class="row">
+                <div class="col s12">
+                    <h4>Formularios</h4>
+                    <p>Formularios con validación y animaciones fluidas.</p>
+                    
+                    <div class="col s12 m6">
+                        <div class="input-field">
+                            <i class="material-icons prefix">account_circle</i>
+                            <input id="icon_prefix" type="text" class="validate">
+                            <label for="icon_prefix">Nombre de usuario</label>
+                        </div>
+                        
+                        <div class="input-field">
+                            <i class="material-icons prefix">phone</i>
+                            <input id="icon_telephone" type="tel" class="validate">
+                            <label for="icon_telephone">Teléfono</label>
+                        </div>
+                        
+                        <div class="input-field">
+                            <textarea id="textarea1" class="materialize-textarea"></textarea>
+                            <label for="textarea1">Mensaje</label>
+                        </div>
+                        
+                        <button class="btn waves-effect waves-light" type="submit" name="action">
+                            Enviar
+                            <i class="material-icons right">send</i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tipografía Section -->
+    <section id="tipografia" class="section-padding">
+        <div class="container">
+            <h2 class="center-align">Tipografía</h2>
+            
+            <div class="row">
+                <div class="col s12">
+                    <h4>Escalado Tipográfico</h4>
+                    <p>MaterializeCSS usa Roboto como fuente principal con una escala tipográfica consistente.</p>
+                    
+                    <div class="code-example">
+                        &lt;h1&gt;Encabezado 1&lt;/h1&gt;<br>
+                        &lt;h2&gt;Encabezado 2&lt;/h2&gt;<br>
+                        &lt;h3&gt;Encabezado 3&lt;/h3&gt;<br>
+                        &lt;h4&gt;Encabezado 4&lt;/h4&gt;<br>
+                        &lt;h5&gt;Encabezado 5&lt;/h5&gt;<br>
+                        &lt;h6&gt;Encabezado 6&lt;/h6&gt;<br>
+                        &lt;p&gt;Párrafo de texto&lt;/p&gt;<br>
+                        &lt;p class="flow-text"&gt;Texto con mayor fluidez&lt;/p&gt;
+                    </div>
+                    
+                    <h1>Encabezado 1</h1>
+                    <h2>Encabezado 2</h2>
+                    <h3>Encabezado 3</h3>
+                    <h4>Encabezado 4</h4>
+                    <h5>Encabezado 5</h5>
+                    <h6>Encabezado 6</h6>
+                    <p>Párrafo de texto normal con la fuente Roboto.</p>
+                    <p class="flow-text">Texto con clase flow-text para mejor legibilidad en dispositivos móviles.</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col s12 m6">
+                    <h4>Clases de Texto</h4>
+                    <ul class="collection">
+                        <li class="collection-item"><code class="language-markup">.left-align</code> - Alineación izquierda</li>
+                        <li class="collection-item"><code class="language-markup">.center-align</code> - Alineación centrada</li>
+                        <li class="collection-item"><code class="language-markup">.right-align</code> - Alineación derecha</li>
+                        <li class="collection-item"><code class="language-markup">.truncate</code> - Truncar texto</li>
+                        <li class="collection-item"><code class="language-markup">.no-select</code> - No seleccionable</li>
+                    </ul>
+                </div>
+                
+                <div class="col s12 m6">
+                    <h4>Ejemplos de Aplicación</h4>
+                    <p class="left-align blue-text">Texto alineado a la izquierda en azul</p>
+                    <p class="center-align green-text">Texto centrado en verde</p>
+                    <p class="right-align red-text">Texto alineado a la derecha en rojo</p>
+                    <p class="truncate">Este es un texto muy largo que será truncado si no cabe en el contenedor disponible usando la clase truncate de MaterializeCSS.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ejemplo Práctico Section -->
+    <section id="ejemplo" class="section-padding grey lighten-4">
+        <div class="container">
+            <h2 class="center-align">Ejemplo Práctico: Portafolio Personal</h2>
+            <p class="center-align">Una pequeña interfaz que combina varios componentes de MaterializeCSS</p>
+            
+            <!-- Navbar del ejemplo -->
+            <nav class="teal darken-2">
+                <div class="nav-wrapper">
+                    <div class="container">
+                        <a href="#" class="brand-logo">Mi Portafolio</a>
+                        <ul class="right hide-on-med-and-down">
+                            <li><a href="#about">Sobre mí</a></li>
+                            <li><a href="#projects">Proyectos</a></li>
+                            <li><a href="#contact">Contacto</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Hero Section del portafolio -->
+            <div class="parallax-container">
+                <div class="parallax">
+                    <img src="https://via.placeholder.com/1200x400/00695c/ffffff?text=Desarrollador+Web" alt="Hero Image">
+                </div>
+                <div class="valign-wrapper" style="height: 400px; position: relative; z-index: 1;">
+                    <div class="container center-align white-text">
+                        <h3>Juan Developer</h3>
+                        <h5>Desarrollador Frontend</h5>
+                        <div class="row">
+                            <div class="col s12">
+                                <a class="btn-large waves-effect waves-light teal lighten-1">
+                                    <i class="material-icons left">person</i>Conóceme
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sobre mí Section -->
+            <div class="container section-padding">
+                <div id="about" class="row">
+                    <div class="col s12 m4">
+                        <div class="card">
+                            <div class="card-image">
+                                <img src="https://via.placeholder.com/300x300/00897b/ffffff?text=Foto+Perfil" alt="Profile">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col s12 m8">
+                        <h4>Sobre mí</h4>
+                        <p class="flow-text">Soy un desarrollador frontend apasionado por crear experiencias web modernas y responsivas.</p>
+                        <p>Especializado en HTML5, CSS3, JavaScript y frameworks modernos como React y Vue.js. Me encanta trabajar con Material Design para crear interfaces intuitivas y atractivas.</p>
+                        
+                        <div class="row">
+                            <div class="col s12 m6">
+                                <div class="card-panel teal lighten-4">
+                                    <h5>Habilidades Técnicas</h5>
+                                    <div class="chip">HTML5</div>
+                                    <div class="chip">CSS3</div>
+                                    <div class="chip">JavaScript</div>
+                                    <div class="chip">React</div>
+                                    <div class="chip">MaterializeCSS</div>
+                                </div>
+                            </div>
+                            <div class="col s12 m6">
+                                <div class="card-panel blue-grey lighten-4">
+                                    <h5>Herramientas</h5>
+                                    <div class="chip">Git</div>
+                                    <div class="chip">VS Code</div>
+                                    <div class="chip">Figma</div>
+                                    <div class="chip">Webpack</div>
+                                    <div class="chip">npm</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyectos Section -->
+                <div id="projects" class="row">
+                    <div class="col s12">
+                        <h4>Mis Proyectos</h4>
+                    </div>
+                    
+                    <div class="col s12 m6 l4">
+                        <div class="card hoverable">
+                            <div class="card-image">
+                                <img src="https://via.placeholder.com/300x200/00796b/ffffff?text=E-commerce" alt="Project 1">
+                                <span class="card-title">E-commerce Platform</span>
+                            </div>
+                            <div class="card-content">
+                                <p>Plataforma de comercio electrónico construida con React y MaterializeCSS.</p>
+                            </div>
+                            <div class="card-action">
+                                <a href="#">Ver Demo</a>
+                                <a href="#">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col s12 m6 l4">
+                        <div class="card hoverable">
+                            <div class="card-image">
+                                <img src="https://via.placeholder.com/300x200/00695c/ffffff?text=Dashboard" alt="Project 2">
+                                <span class="card-title">Admin Dashboard</span>
+                            </div>
+                            <div class="card-content">
+                                <p>Panel de administración responsive con gráficos interactivos.</p>
+                            </div>
+                            <div class="card-action">
+                                <a href="#">Ver Demo</a>
+                                <a href="#">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col s12 m6 l4">
+                        <div class="card hoverable">
+                            <div class="card-image">
+                                <img src="https://via.placeholder.com/300x200/004d40/ffffff?text=Portfolio" alt="Project 3">
+                                <span class="card-title">Portfolio Creative</span>
+                            </div>
+                            <div class="card-content">
+                                <p>Portafolio creativo con animaciones y diseño minimalista.</p>
+                            </div>
+                            <div class="card-action">
+                                <a href="#">Ver Demo</a>
+                                <a href="#">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contacto Section -->
+                <div id="contact" class="row">
+                    <div class="col s12">
+                        <h4>Contacto</h4>
+                    </div>
+                    
+                    <div class="col s12 m6">
+                        <div class="card">
+                            <div class="card-content">
+                                <span class="card-title">Envíame un mensaje</span>
+                                
+                                <div class="row">
+                                    <div class="input-field col s12">
+                                        <i class="material-icons prefix">account_circle</i>
+                                        <input id="name" type="text" class="validate">
+                                        <label for="name">Nombre</label>
+                                    </div>
+                                    <div class="input-field col s12">
+                                        <i class="material-icons prefix">email</i>
+                                        <input id="email" type="email" class="validate">
+                                        <label for="email">Email</label>
+                                    </div>
+                                    <div class="input-field col s12">
+                                        <i class="material-icons prefix">message</i>
+                                        <textarea id="message" class="materialize-textarea"></textarea>
+                                        <label for="message">Mensaje</label>
+                                    </div>
+                                    <button class="btn waves-effect waves-light teal" type="submit">
+                                        Enviar Mensaje
+                                        <i class="material-icons right">send</i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col s12 m6">
+                        <div class="card blue-grey darken-1 white-text">
+                            <div class="card-content">
+                                <span class="card-title">Información de Contacto</span>
+                                <p><i class="material-icons left">email</i> juan.developer@email.com</p>
+                                <p><i class="material-icons left">phone</i> +1 234 567 890</p>
+                                <p><i class="material-icons left">location_on</i> Ciudad, País</p>
+                                
+                                <div class="card-action">
+                                    <a href="#" class="white-text">
+                                        <i class="material-icons">language</i> Website
+                                    </a>
+                                    <a href="#" class="white-text">
+                                        <i class="material-icons">code</i> GitHub
+                                    </a>
+                                    <a href="#" class="white-text">
+                                        <i class="material-icons">work</i> LinkedIn
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparación con CSS tradicional -->
+    <section class="section-padding">
+        <div class="container">
+            <h2 class="center-align">Comparación con CSS Tradicional</h2>
+            
+            <div class="row">
+                <div class="col s12">
+                    <table class="striped highlight responsive-table comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Aspecto</th>
+                                <th>CSS Tradicional</th>
+                                <th>MaterializeCSS</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Desarrollo inicial</td>
+                                <td>Requiere escribir todo desde cero</td>
+                                <td>Componentes pre-construidos</td>
+                            </tr>
+                            <tr>
+                                <td>Responsive Design</td>
+                                <td>Media queries manuales</td>
+                                <td>Sistema de grid automático</td>
+                            </tr>
+                            <tr>
+                                <td>Consistencia</td>
+                                <td>Depende del desarrollador</td>
+                                <td>Diseño consistente garantizado</td>
+                            </tr>
+                            <tr>
+                                <td>Tiempo de desarrollo</td>
+                                <td>Más lento</td>
+                                <td>Más rápido</td>
+                            </tr>
+                            <tr>
+                                <td>Personalización</td>
+                                <td>Totalmente personalizable</td>
+                                <td>Limitado al framework</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="page-footer blue-grey darken-3">
+        <div class="container">
+            <div class="row">
+                <div class="col s12 m6">
+                    <h5 class="white-text">MaterializeCSS Framework</h5>
+                    <p class="grey-text text-lighten-4">
+                        Un proyecto demostrativo de las características y capacidades de MaterializeCSS 
+                        para el desarrollo frontend moderno.
+                    </p>
+                </div>
+                <div class="col s12 m4 offset-m2">
+                    <h5 class="white-text">Enlaces</h5>
+                    <ul>
+                        <li><a class="grey-text text-lighten-3" href="#introduccion">Introducción</a></li>
+                        <li><a class="grey-text text-lighten-3" href="#maquetacion">Maquetación</a></li>
+                        <li><a class="grey-text text-lighten-3" href="#componentes">Componentes</a></li>
+                        <li><a class="grey-text text-lighten-3" href="#tipografia">Tipografía</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <div class="container">
+                © 2026 😜😜😜 Proyecto MaterializeCSS - Desarrollado con fines educativos
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
